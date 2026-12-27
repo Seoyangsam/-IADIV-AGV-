@@ -1,0 +1,6 @@
+{
+  "name":"iadiv-agv-workshop",
+  "private":true,
+  "scripts":{"build":"python source/build.py"},
+  "dependencies":{"three":"0.160.0","sculta-3d":"0.5.1","esbuild":"0.25.12"}
+}

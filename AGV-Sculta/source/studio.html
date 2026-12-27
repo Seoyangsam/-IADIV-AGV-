@@ -1,0 +1,24 @@
+<dialog id="studio" aria-label="三维拆装实训">
+<div class="workshop">
+<div class="labHeader"><div><strong>行知 IADIV</strong><span>三维拆装实训</span></div>
+<div class="labTabs"><button id="tabBat">动力电池</button><button id="tabSSD">主机 SSD</button></div>
+<button id="exitLab">×　退出</button></div>
+<div class="labGrid">
+<div class="studioLeft">
+<div id="mount"></div>
+<div id="bottomLab">
+<div class="labCaption"><span id="stepNumber"></span><strong id="stepHead"></strong></div>
+<div id="explain"></div>
+<div class="scrub"><input id="track" type="range" step=".001" min="0" max="8" value="0" aria-label="动画进度"><span id="elapsed"></span></div>
+<div class="transport"><button id="backStep">上一步</button><button id="playLab">▶ 播放</button><button id="nextStep">下一步</button>
+<select id="rate" aria-label="播放速度"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select><label><input type="checkbox" id="once">逐步暂停</label></div>
+</div></div>
+<div class="studioRight">
+<div class="chapterTitle"><b>操作顺序</b><small id="chapterTotal"></small></div>
+<div id="chapters"></div>
+<div class="refBox"><div class="chapterTitle"><b>实物对照</b><button id="album">查看全部 16 张 ↗</button></div>
+<button class="ref" id="viewRef"><img id="refPic" alt="实物参考照片"><span id="refText"></span></button></div>
+<div class="checkpoint"><b>复核要点</b><p id="caution"></p></div>
+<div class="labFoot">教学示意 · 非本机维修手册。实机操作须由授权人员按厂家规程执行，播放进度不计入维修确认。</div>
+</div></div></div></dialog>
+<dialog id="photoView"><div class="row"><b id="photoTitle"></b><button onclick="document.getElementById('photoView').close()">关闭 ×</button></div><img alt="AGV 实物细节" id="realPic"><div class="row"><button id="beforePhoto">← 上一张</button><span id="photoNum"></span><button id="afterPhoto">下一张 →</button></div></dialog>
